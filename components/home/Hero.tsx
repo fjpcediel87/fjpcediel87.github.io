@@ -26,12 +26,12 @@ export default function Hero() {
   const t = translations[language];
 
   return (
-    <section className="bg-[#101C30] text-white">
-      <div className="mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 px-8 py-20 lg:grid-cols-2 lg:gap-20">
+    <section className="bg-[var(--color-navy)] text-white">
+      <div className="mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 px-8 py-20 md:grid-cols-2 lg:gap-20">
 
         {/* Left: Editorial content */}
         <div>
-          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-teal-400">
+          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-[var(--color-turquoise)]">
             {t.category}
           </p>
 
@@ -39,13 +39,13 @@ export default function Hero() {
             {t.title}
           </h1>
 
-          <p className="mb-10 max-w-xl text-lg leading-relaxed text-slate-300">
+          <p className="mb-10 max-w-xl text-lg leading-relaxed text-[var(--color-text-light-muted)]">
             {t.description}
           </p>
 
           <a
             href="#projects"
-            className="inline-block rounded-full bg-[#F47C68] px-8 py-4 font-semibold text-[#101C30] transition-colors hover:bg-[#FF9B87]"
+            className="inline-block rounded-full bg-[var(--color-coral)] px-8 py-4 font-semibold text-[var(--color-text-dark)] transition-colors hover:bg-[var(--color-coral-hover)]"
           >
             {t.button}
           </a>

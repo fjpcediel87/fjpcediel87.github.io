@@ -31,9 +31,22 @@ export default function Header() {
     <header className="bg-white text-[#101C30]">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-8 py-6">
 
-        <a href="/" className="text-xl font-bold">
-          Fernando Perozo-Cediel
-        </a>
+        <a
+  href="/"
+  className="flex items-center gap-3"
+>
+  <img
+    src="/fjpcicon3.png"
+    alt="Fernando Perozo-Cediel"
+    width={200}
+    height={160}
+    className="h-30 w-30 object-contain"
+  />
+
+  <span className="text-xl font-bold">
+    Fernando Perozo-Cediel
+  </span>
+</a>
 
         <nav aria-label="Main navigation">
           <ul className="flex flex-wrap items-center gap-6 text-sm font-medium">

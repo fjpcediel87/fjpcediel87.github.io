@@ -1,8 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-navy: #080F24;
+  --color-navy-light: #101C30;
+
+  --color-coral: #FF6B57;
+  --color-coral-hover: #FF8A75;
+
+  --color-turquoise: #00E5D0;
+  
+  --color-violet: #A78BFA;
+
+  --color-text-primary: #F8FAFC;
+  --color-text-dark: #101C30;
+
+  --color-surface: #FFFFFF;
+  --color-text-muted: #475569;
+--color-text-light-muted: #CBD5E1;
 }
 
 @theme inline {

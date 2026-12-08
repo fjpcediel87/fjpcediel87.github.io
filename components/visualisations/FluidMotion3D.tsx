@@ -27,12 +27,39 @@ export default function FluidMotion3D() {
       Math.min(window.devicePixelRatio, 2)
     );
 
-    renderer.setSize(
+    {/* Paso 52 renderer.setSize(
       container.clientWidth,
       container.clientHeight
-    );
+    );*/}
 
     container.appendChild(renderer.domElement);
+    // Adjust camera and renderer to container dimensions
+function resizeScene() {
+  if (!container) return;
+
+  const width = container.clientWidth;
+  const height = container.clientHeight;
+
+  if (width === 0 || height === 0) return;
+
+  const aspect = width / height;
+  const verticalSize = 8;
+
+  camera.left = -(verticalSize * aspect) / 2;
+  camera.right = (verticalSize * aspect) / 2;
+  camera.top = verticalSize / 2;
+  camera.bottom = -verticalSize / 2;
+
+  camera.updateProjectionMatrix();
+
+  renderer.setSize(width, height);
+}
+
+const resizeObserver = new ResizeObserver(resizeScene);
+
+resizeObserver.observe(container);
+
+resizeScene();
 
     // 2. Create particles
     const count = 350;
@@ -302,6 +329,7 @@ trailGeometry.attributes.color.needsUpdate = true;
     // 4. Clean up resources
     return () => {
       cancelAnimationFrame(frameId);
+      resizeObserver.disconnect();
       geometry.dispose();
       material.dispose();
       renderer.dispose();
