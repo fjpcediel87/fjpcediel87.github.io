@@ -52,20 +52,40 @@ export default function Header() {
           <ul className="flex flex-wrap items-center gap-6 text-sm font-medium">
 
             <li>
-              <a href="#research">{t.research}</a>
-            </li>
+  <a
+    href="/research"
+    className="transition-colors hover:text-[var(--color-turquoise)]"
+  >
+    {t.research}
+  </a>
+</li>
 
-            <li>
-              <a href="#laboratory">{t.laboratory}</a>
-            </li>
+          <li>
+  <a
+    href="/lab"
+    className="transition-colors hover:text-[var(--color-turquoise)]"
+  >
+    {t.laboratory}
+  </a>
+</li>
 
-            <li>
-              <a href="#observatory">{t.observatory}</a>
-            </li>
+         <li>
+  <a
+    href="/observatory"
+    className="transition-colors hover:text-[var(--color-turquoise)]"
+  >
+    {t.observatory}
+  </a>
+</li>
 
-            <li>
-              <a href="#writing">{t.writing}</a>
-            </li>
+         <li>
+  <a
+    href="/writing"
+    className="transition-colors hover:text-[var(--color-turquoise)]"
+  >
+    {t.writing}
+  </a>
+</li>
 
             <li>
               <a href="#about">{t.about}</a>
