@@ -53,7 +53,7 @@ export default function Header() {
 
             <li>
   <a
-    href="/research"
+    href="/research/"
     className="transition-colors hover:text-[var(--color-turquoise)]"
   >
     {t.research}
@@ -62,7 +62,7 @@ export default function Header() {
 
           <li>
   <a
-    href="/lab"
+    href="/lab/"
     className="transition-colors hover:text-[var(--color-turquoise)]"
   >
     {t.laboratory}
@@ -71,7 +71,7 @@ export default function Header() {
 
          <li>
   <a
-    href="/observatory"
+    href="/observatory/"
     className="transition-colors hover:text-[var(--color-turquoise)]"
   >
     {t.observatory}
@@ -80,7 +80,7 @@ export default function Header() {
 
          <li>
   <a
-    href="/writing"
+    href="/writing/"
     className="transition-colors hover:text-[var(--color-turquoise)]"
   >
     {t.writing}
