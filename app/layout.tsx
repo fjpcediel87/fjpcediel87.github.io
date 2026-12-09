@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fernando Perozo-Cediel | About",
+  title: "Fernando Perozo-Cediel | Home",
   description: "Personal journey, research, engineering and technology.",
 };
 
