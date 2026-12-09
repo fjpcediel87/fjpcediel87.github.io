@@ -1,6 +1,8 @@
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
+import JourneyTimeline from "./components/JourneyTimeline";
+
 
 const translations = {
   en: {
@@ -35,13 +37,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="px-8 py-20">
-        <div className="mx-auto max-w-7xl">
-          <p className="text-lg text-[var(--color-text-muted)]">
-            {t.comingSoon}
-          </p>
-        </div>
-      </section>
+      <section className="bg-[var(--color-navy)]">
+  <JourneyTimeline language={language} />
+</section>
+
     </main>
+    
   );
 }

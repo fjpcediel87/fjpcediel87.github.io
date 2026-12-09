@@ -86,10 +86,16 @@ export default function Header() {
     {t.writing}
   </a>
 </li>
+<li>
+  <a
+    href="/about/"
+    className="transition-colors hover:text-[var(--color-turquoise)]"
+  >
+    {t.about}
+  </a>
+</li>
 
-            <li>
-              <a href="#about">{t.about}</a>
-            </li>
+           
 
           </ul>
         </nav>
