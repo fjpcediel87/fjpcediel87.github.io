@@ -2,6 +2,7 @@
 
 import { useLanguage } from "@/context/LanguageContext";
 import { articles, languageNames } from "@/data/articles";
+import ProjectCard from "@/components/home/ProjectCard";
 
 const translations = {
   en: {
@@ -52,41 +53,32 @@ export default function WritingPage() {
               const originalLanguage =
                 languageNames[article.originalLanguage][language];
 
-              return (
-               <article
-  key={article.id}
-  className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
->
-  <div className="h-full border-l-4 border-[var(--color-coral)] p-8 md:p-12">
-                  <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[var(--color-coral)]">
-                    {content.category}
-                  </p>
+            return (
+  <ProjectCard
+    key={article.id}
+    category={content.category}
+    title={article.title}
+    description={content.description}
+    accent="coral"
+  >
+    <div className="mt-6">
+      <p className="mb-4 text-sm text-[var(--color-text-muted)]">
+        {t.language}: {originalLanguage}
+      </p>
 
-                  <h3 className="mb-4 text-2xl font-bold text-[var(--color-text-dark)]">
-                    {article.title}
-                  </h3>
-
-                  <p className="mb-4 text-sm text-[var(--color-text-muted)]">
-                    {t.language}: {originalLanguage}
-                  </p>
-
-                  <p className="mb-8 leading-relaxed text-[var(--color-text-muted)]">
-                    {content.description}
-                  </p>
-
-                  {article.url && (
-                    <a
-                      href={article.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-semibold text-[var(--color-coral)] hover:underline"
-                    >
-                      {t.read} →
-                    </a>
-                  )}
-                  </div>
-                </article>
-              );
+      {article.url && (
+        <a
+          href={article.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-[var(--color-coral)] hover:underline"
+        >
+          {t.read} →
+        </a>
+      )}
+    </div>
+  </ProjectCard>
+);
             })}
           </div>
 

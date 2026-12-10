@@ -1,6 +1,7 @@
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
+import ProjectCard from "@/components/home/ProjectCard";
 
 const translations = {
   en: {
@@ -9,21 +10,25 @@ const translations = {
     areas: [
       {
         title: "Materials Science",
+        category: "Materials & Chemistry",
         description:
           "Advanced materials, graphene, molecular adsorption, corrosion and computational materials science.",
       },
       {
         title: "Computational Engineering",
+        category: "Engineering & Simulation",
         description:
           "Fluid dynamics, transport phenomena, process control and numerical simulation.",
       },
       {
         title: "Artificial Intelligence",
+        category: "AI & Computing",
         description:
           "Machine learning, reinforcement learning, AI agents and scientific discovery.",
       },
       {
         title: "Research Intelligence",
+        category: "Emerging Technologies",
         description:
           "Semiconductors, quantum technologies, catalysis and emerging research ecosystems.",
       },
@@ -37,21 +42,25 @@ const translations = {
     areas: [
       {
         title: "Ciencia de materiales",
+        category: "Materiales y química",
         description:
           "Materiales avanzados, grafeno, adsorción molecular, corrosión y ciencia computacional de materiales.",
       },
       {
         title: "Ingeniería computacional",
+        category: "Ingeniería y simulación",
         description:
           "Dinámica de fluidos, fenómenos de transporte, control de procesos y simulación numérica.",
       },
       {
         title: "Inteligencia artificial",
+        category: "IA y computación",
         description:
           "Aprendizaje automático, aprendizaje por refuerzo, agentes de IA y descubrimiento científico.",
       },
       {
         title: "Inteligencia de investigación",
+        category: "Tecnologías emergentes",
         description:
           "Semiconductores, tecnologías cuánticas, catálisis y ecosistemas emergentes de investigación.",
       },
@@ -79,20 +88,15 @@ export default function ResearchPage() {
 
       <section className="px-8 py-20">
         <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-2">
-          {t.areas.map((area) => (
-            <article
-              key={area.title}
-              className="rounded-xl border border-slate-200 bg-white p-8 shadow-sm transition-shadow hover:shadow-lg"
-            >
-              <h2 className="mb-4 text-2xl font-bold text-[var(--color-text-dark)]">
-                {area.title}
-              </h2>
-
-              <p className="leading-relaxed text-[var(--color-text-muted)]">
-                {area.description}
-              </p>
-            </article>
-          ))}
+         {t.areas.map((area) => (
+  <ProjectCard
+    key={area.title}
+    category={area.category}
+    title={area.title}
+    description={area.description}
+    accent="turquoise"
+  />
+))}
         </div>
       </section>
     </main>

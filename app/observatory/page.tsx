@@ -1,6 +1,7 @@
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
+import ProjectCard from "@/components/home/ProjectCard";
 
 const translations = {
   en: {
@@ -113,23 +114,14 @@ export default function ObservatoryPage() {
       <section className="px-8 py-20">
         <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-2">
           {t.regions.map((region) => (
-            <article
-              key={region.name}
-              className="rounded-xl border border-slate-200 bg-white p-8 shadow-sm transition-shadow hover:shadow-lg"
-            >
-              <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[var(--color-violet)]">
-                {region.category}
-              </p>
-
-              <h2 className="mb-4 text-2xl font-bold text-[var(--color-text-dark)]">
-                {region.name}
-              </h2>
-
-              <p className="leading-relaxed text-[var(--color-text-muted)]">
-                {region.description}
-              </p>
-            </article>
-          ))}
+  <ProjectCard
+    key={region.name}
+    category={region.category}
+    title={region.name}
+    description={region.description}
+    accent="violet"
+  />
+))}
         </div>
       </section>
     </main>

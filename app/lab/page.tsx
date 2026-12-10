@@ -5,6 +5,7 @@ Mantendremos el mismo estilo visual de Research, pero organizaremos el contenido
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
+import ProjectCard from "@/components/home/ProjectCard";
 
 const translations = {
   en: {
@@ -92,24 +93,15 @@ export default function LabPage() {
 
       <section className="px-8 py-20">
         <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-2">
-          {t.experiments.map((experiment) => (
-            <article
-              key={experiment.title}
-              className="rounded-xl border border-slate-200 bg-white p-8 shadow-sm transition-shadow hover:shadow-lg"
-            >
-              <p className="mb-3 text-xs font-bold uppercase tracking-widest text-[var(--color-coral)]">
-                {experiment.category}
-              </p>
-
-              <h2 className="mb-4 text-2xl font-bold text-[var(--color-text-dark)]">
-                {experiment.title}
-              </h2>
-
-              <p className="leading-relaxed text-[var(--color-text-muted)]">
-                {experiment.description}
-              </p>
-            </article>
-          ))}
+        {t.experiments.map((experiment) => (
+  <ProjectCard
+    key={experiment.title}
+    category={experiment.category}
+    title={experiment.title}
+    description={experiment.description}
+    accent="coral"
+  />
+))}
         </div>
       </section>
     </main>
