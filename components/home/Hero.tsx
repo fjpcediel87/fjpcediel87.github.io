@@ -52,8 +52,7 @@ export default function Hero() {
         </div>
 
         {/* Right: Scientific visualisation placeholder */}
-        <div className="flex min-h-[400px] items-center justify-center">
-  {/*<OpenEndedLearning />*/}
+        <div className="flex min-h-[400px] min-w-0 w-full items-center justify-center">
   <FluidMotion3D />
 </div>
 
