@@ -36,12 +36,39 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+      
 
       <section className="bg-[var(--color-navy)]">
   <JourneyTimeline language={language} />
+ <div className="mx-auto max-w-4xl px-6 py-16 text-center">
+  <h2 className="mb-4 text-3xl font-bold text-white">
+    {language === "en"
+      ? "Across Places, Through Science"
+      : "A través de lugares y ciencia"}
+  </h2>
+
+  <p className="mx-auto mb-8 max-w-2xl leading-relaxed text-[var(--color-text-light-muted)]">
+    {language === "en"
+      ? "Explore the places, cultures, and experiences that have shaped my journey through an interactive 3D StoryMap."
+      : "Explora los lugares, culturas y experiencias que han marcado mi recorrido mediante un StoryMap interactivo en 3D."}
+  </p>
+
+  <a
+    href="https://storymaps.arcgis.com/stories/26bc9e0f8a5244f38ae30e77c2d2a5ac"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center rounded-xl bg-[var(--color-turquoise)] px-6 py-3 font-semibold text-white transition-opacity hover:opacity-90"
+  >
+    {language === "en"
+      ? "Explore My Journey in ArcGIS StoryMaps ↗"
+      : "Explora mi recorrido en ArcGIS StoryMaps ↗"}
+  </a>
+</div>
 </section>
 
+
     </main>
+
     
   );
 }
